@@ -21,13 +21,6 @@ export function Hero() {
             Transforming Ideas into Digital Reality
           </p>
         </div>
-        
-       {/* Scroll Indicator 
-        <div className="absolute bottom-2 left-1/2 -translate-x-1/2 animate-bounce z-10">
-          <div className="w-6 h-10 border-2 border-white rounded-full flex items-start justify-center p-2">
-            <div className="w-1.5 h-3 bg-white rounded-full"></div>
-          </div>
-        </div>*/}
       </section>
 
       {/* Content Section */}
