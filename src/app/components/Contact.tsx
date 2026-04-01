@@ -163,7 +163,7 @@ export function Contact() {
                   <div className="w-8 h-8 rounded-full bg-white/20 border-2 border-white"></div>
                   <div className="w-8 h-8 rounded-full bg-white/20 border-2 border-white"></div>
                 </div>
-                <span className="text-sm text-blue-100">50+ team members ready to help</span>
+                <span className="text-sm text-blue-100">Experienced team members ready to help</span>
               </div>
             </div>
           </div>

@@ -1,17 +1,91 @@
 import { ArrowRight, Code, Zap, Shield } from 'lucide-react';
 var logo = "src/assets/Vortex Web Solutions logo design.png";
+
+import { useEffect, useState } from "react";
+
 export function Hero() {
+
+const [showIntro, setShowIntro] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setShowIntro(false);
+    }, 3500);
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <>
-      {/* Full Screen Logo Section */}
-      <section className="h-screen w-full relative overflow-hidden bg-gradient-to-br from-blue-600 via-purple-600 to-blue-800">
-        {/* Background Image - Full Screen */}
-        <img 
-          src={logo} 
-          alt="Vortex Web Solutions" 
-          className="absolute inset-0 w-full h-full object-cover"
+      {/* Intro Animation Section - Only show on first visit */}
+      {showIntro && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-[#0B1D3A]">
+      <svg
+        width="400"
+        height="400"
+        viewBox="0 0 200 200"
+        className="animate-fade-in"
+      >
+        {/* Outer Circle */}
+        <circle
+          cx="100"
+          cy="100"
+          r="80"
+          stroke="#F5F7FA"
+          strokeWidth="2"
+          fill="none"
+          className="draw"
         />
+
+        {/* Square */}
+        <rect
+          x="50"
+          y="50"
+          width="100"
+          height="100"
+          stroke="#6C4BFF"
+          strokeWidth="2"
+          fill="none"
+          className="draw delay-1"
+        />
+
+        {/* Diagonal Lines */}
+        <line
+          x1="50"
+          y1="50"
+          x2="150"
+          y2="150"
+          stroke="#FF4D2D"
+          strokeWidth="2"
+          className="draw delay-2"
+        />
+        <line
+          x1="150"
+          y1="50"
+          x2="50"
+          y2="150"
+          stroke="#FF7A3D"
+          strokeWidth="2"
+          className="draw delay-3"
+        />
+
+        {/* V Text */}
+        <text
+          x="100"
+          y="115"
+          textAnchor="middle"
+          fontSize="48"
+          fill="#F5F7FA"
+          className="fade delay-4"
+        >
+          V
+        </text>
+      </svg>
+    </div>
+      )}
         
+      {/* Full Screen Logo Section - Always visible */}
+      <section className="h-screen w-full relative overflow-hidden bg-gradient-to-br from-blue-600 via-purple-600 to-blue-800">
         {/* Overlay for better text visibility */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40"></div>
         
@@ -24,7 +98,7 @@ export function Hero() {
       </section>
 
       {/* Content Section */}
-      <section id="home" className="py-20 px-4 lg:px-8 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+      <section id="home" className="py-20 px-4 lg:px-8 bg-gradient-to-br from-lightblue via-lightgray to-[#FF4D2D]">
         <div className="container mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Column - Content */}
@@ -66,23 +140,6 @@ export function Hero() {
                   <span className="text-gray-700">Secure Solutions</span>
                 </div>
               </div>
-
-              {/* CTA Buttons 
-              <div className="flex flex-wrap gap-4">
-                <a
-                  href="#contact"
-                  className="bg-blue-600 text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition-colors flex items-center gap-2 shadow-lg shadow-blue-600/30"
-                >
-                  Start Your Project
-                  <ArrowRight className="w-5 h-5" />
-                </a>
-                <a
-                  href="#portfolio"
-                  className="bg-white text-gray-700 px-8 py-4 rounded-lg hover:bg-gray-50 transition-colors border border-gray-200"
-                >
-                  View Our Work
-                </a>
-              </div>*/}
 
               {/* Stats */}
               <div className="grid grid-cols-3 gap-8 pt-8 border-t border-gray-200">

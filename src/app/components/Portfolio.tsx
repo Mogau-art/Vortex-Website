@@ -29,7 +29,7 @@ const projects = [
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="py-20 px-4 lg:px-8 bg-white">
+    <section id="portfolio" className="py-20 px-4 lg:px-8 bg-purple-400">
       <div className="container mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -39,8 +39,8 @@ export function Portfolio() {
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Projects
           </h2>
-          <p className="text-xl text-gray-600">
-            Explore some of our software offerswe can develop for you
+          <p className="text-xl text-gray-600 font-bold">
+            Explore some of our software offers we can develop for you
           </p>
         </div>
 
@@ -78,16 +78,6 @@ export function Portfolio() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* CTA */}
-        <div className="text-center mt-12">
-          <a
-            href="#contact"
-            className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition-colors"
-          >
-            Start Your Project
-          </a>
         </div>
       </div>
     </section>

@@ -50,7 +50,7 @@ const colorClasses: Record<string, { bg: string; icon: string; border: string }>
 
 export function Services() {
   return (
-    <section id="services" className="py-20 px-4 lg:px-8 bg-white">
+    <section id="services" className="py-20 px-4 lg:px-8 bg-blue-400">
       <div className="container mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -60,7 +60,7 @@ export function Services() {
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Comprehensive Software Solutions
           </h2>
-          <p className="text-xl text-gray-600">
+          <p className="text-xl text-black-600">
             We offer a full spectrum of development services to bring your vision to life
           </p>
         </div>
